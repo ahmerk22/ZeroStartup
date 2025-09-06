@@ -1,0 +1,99 @@
+Visual Snapshot
+
+Hero Section: A dark, bold background with the headline:
+“AI Websites Made For Business Not Just Looks”
+Beneath it: “Try our free AI website builder to create anything from informational sites to ecommerce stores in just a few clicks.”
+
+Below the main headline, a prominent search/input field appears—likely for describing your site idea (e.g., "Construction company website")—and a glowing “Generate” button beside it.
+
+Preview carousel of template examples sits below, featuring various business types like floral services, photography, etc.
+
+Key Features & Functionality (from web content)
+
+AI Website Generation
+
+Describe your concept → let AI generate a full website (structure, copy, layout)
+
+webdash.io
+
+Customization Tools
+
+Chat with AI to refine content
+
+Fine-tune layout and design through a drag-and-drop editor
+
+webdash.io
+TikTok
+
+Optimization & Publishing
+
+Mobile-responsive output
+
+SEO and speed optimization (targets 90+ PageSpeed score)
+
+One-click publish with SSL support
+
+webdash.io
++1
+
+Pricing & Plans
+
+Business, Agency, Enterprise tiers
+
+Features per plan:
+
+AI builder, drag-and-drop editor
+
+eCommerce, Elementor AI Assist
+
+Hosting (Google Cloud), Free SSL
+
+Page regenerations, visitors limits, collaborators, uptime, SEO
+
+webdash.io
+
+Onboarding Flow (How it Works)
+As summarized by the site:
+
+Describe your website idea
+
+Review/edit the structure
+
+Pick theme/colors
+
+AI builds your site
+
+webdash.io
+
+Layout Breakdown
+
+Hero Area: Bold heading + tagline, input + generate CTA, preview of AI-generated site examples.
+
+How It Works: Numbered four-step process explaining AI generation.
+
+Feature Banners: Highlights like "SEO optimized", "mobile responsive", "eCommerce-enabled", "speed-focused".
+
+Testimonials / Feedback: Real user quotes praising ease, AI, results (from search snippet structure).
+
+Pricing Section: Comparison of Business, Agency, Enterprise plans with bullet features.
+
+Call-to-Action Banner: “Get Started for Free” or similar repeated for emphasis.
+
+Footer: Navigation links (Privacy, FAQ, Help Center, social links, policy links).
+
+Color Scheme & Visual Style
+
+Dark Hero backdrop, rich black or charcoal, for high contrast.
+
+Accent/CTA color: Bright orange gradient (Generate button) to draw attention.
+
+Text colors: White for headings on dark, and likely dark on lighter backgrounds.
+
+Design tone: Clean, modern, one-page feel with emphasis on AI-powered ease and speed—minimalistic but bold.
+
+Summary Table
+Aspect	Details
+Homepage Visual	Dark hero with bold headline, input + Generate button, preview cards
+Key Features	AI-powered site generation, drag-and-drop editor, optimizations, SSL
+Structure/Layout	Hero → How it works → Features → Testimonials → Pricing → CTA → Footer
+Design Elements	Dark background, bright orange CTA, clean sans typography, high contrast
